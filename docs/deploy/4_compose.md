@@ -86,7 +86,7 @@ SQL 은 데이터 접근 계층(`app/db/`)에만 있어, 상품과 주문의 엔
   **내 컴퓨터**
 
   ```bash
-  scp -i $HOME/.ssh/shop-vm .env student@고정외부IP:shop-backend/.env
+  scp -i $HOME/.ssh/shop-vm .env student@34.64.244.66:shop-backend/.env
   ```
 
   `-i` 뒤는 개인키 파일, `.env` 는 보낼 파일, 콜론(`:`) 뒤는 VM 에 저장할 위치입니다.
@@ -120,7 +120,7 @@ SQL 은 데이터 접근 계층(`app/db/`)에만 있어, 상품과 주문의 엔
   ```
 
 - [ ] `nginx`, `app`, `db` 가 모두 `Up` 이고, `PORTS` 에 `0.0.0.0:80` 이 있는 것은 `nginx` 하나인지 보기
-- [ ] 20초쯤 뒤 브라우저에서 `http://고정외부IP/docs` 열기
+- [ ] 20초쯤 뒤 브라우저에서 `http://34.64.244.66/docs` 열기
 - [ ] 앱의 로그에 `테이블이 없어 샘플 데이터를 넣습니다` 가 있는지 보기
 
   **VM**
